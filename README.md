@@ -14,6 +14,8 @@ Modular orbital debris collection and deorbit concept featuring a cassette pod, 
 
 <img src="./visual%20proof%20of%20concept.jpeg" alt="STCS KSP Orbital Testbed" width="900">
 
+![Trash Collector orbital testbed with active ion propulsion](collector_thrust.png)
+
 ## Running the Simulation
 
 Requires Python 3.10+ (standard library only):
